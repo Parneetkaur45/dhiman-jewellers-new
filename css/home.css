@@ -1,0 +1,184 @@
+/* ==========================================================
+   Home page styles (index.php)
+   ========================================================== */
+
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Shop Card */
+.shop-thumb {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-thumb:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Wrap */
+.shop-image-wrap {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.shop-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.shop-thumb:hover .shop-image {
+    transform: scale(1.1);
+}
+
+/* Overlay Button */
+.shop-btn-wrap {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.shop-thumb:hover .shop-btn-wrap {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-5px);
+}
+
+/* Golden Button */
+.btn-gold {
+    background: #d4af37;
+    color: #1c1c1c;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px 22px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+}
+
+.btn-gold:hover {
+    background: #b8962d;
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.6);
+}
+
+/* About Images */
+.about-image {
+    border-radius: 15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Opening Hours Block */
+.featured-custom-block {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.featured-custom-block:hover {
+    transform: translateY(-5px);
+}
+
+/* Luxury background (black + gold gradient) */
+.opening-hours-section {
+    background: linear-gradient(135deg, #1a1a1a 40%, #2a2a2a 100%);
+    position: relative;
+}
+
+/* Card style */
+.opening-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #d4af37;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.opening-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.3);
+}
+
+/* Hero section */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero-scroll-arrow {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    animation: bounce 2s infinite;
+    z-index: 2;
+}
+
+/* Bounce animation for arrow */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-15px); }
+    60% { transform: translateY(-7px); }
+}
+
+/* Highlighted gold text */
+.hero-title span {
+    text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;
+}
+
+/* Smooth fade-in text */
+.hero-section-text {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1.2s forwards;
+}
+
+.hero-section-text h1 {
+    animation-delay: 0.5s;
+}
+
+.hero-section-text p {
+    animation-delay: 1s;
+}
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Contact section */
+.contact-section {
+    background: linear-gradient(135deg, #ffd74f, #ffcc33);
+}
+
+.contact-closing-line {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    background: linear-gradient(90deg, #b8860b, #b8860b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+    max-width: 100%;
+}
